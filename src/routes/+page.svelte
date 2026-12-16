@@ -6,6 +6,7 @@
     <div class="block1">
         <h1>Basic To Do App</h1>
         <h2>Made with Svelte</h2>
+        <hr>
     </div>
 
     <div class="block2">
@@ -17,11 +18,14 @@
 </nav>
 
 <main>
-<h1>To Do List:</h1>
+<div class="titleBlock">
+    <h1>My To Do List:</h1>
+    <hr>
+</div>
 
 <ToDoApp />
 </main>
 
 <footer>
-    
+    <h3>Thanks for helping me Dan</h3>
 </footer>

@@ -1,16 +1,22 @@
 :root {
     --darkblue: #1E2A38;
-    --brown: #382F1E;
+    --brown: #574e3c;
     --bluishgray: #5F6A78;
-    --tan: #8D877B;
+    --tan: #8d8370;
     --skyblue: #8CA0B8;
     --white: #FFFFFF;
 }
 
 h1,h2,h3,h4 {
-      font-family: "Fira Sans Condensed", sans-serif;
-  font-weight: 700;
-  font-style: normal;
+    font-family: "Fira Sans Condensed", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+span, p {
+    font-family: "Fira Sans Condensed", sans-serif;
+    font-style: normal;
+    font-weight: 400;
 }
 
 body {
@@ -24,7 +30,7 @@ footer{
 }
 
 main {
-    width: 60vw;
+    width: 50vw;
     padding: 5vw;
     margin: auto;
     background-color: var(--skyblue);
@@ -36,9 +42,13 @@ main {
 nav {
     background-color: var(--darkblue);
     color: var(--white);
-    padding: 2vw;
+    padding: 4vh 20vw;
     display: flex;
     justify-content: space-between;
+}
+
+.block1 {
+    max-width: fit-content;
 }
 
 .block1 h1 {
@@ -53,14 +63,35 @@ nav {
     font-size: 0.7rem;
 }
 
+.block1 hr {
+    margin-top: 1vh;
+}
+
 .done {
     text-decoration: line-through;
     color: green;
 }
 
+main form {
+    display: flex;
+}
+
 main form input{
-    width: 35vw;
+    margin-right: .5vw;
     border-radius: 5px;
+    flex: 1;
+}
+
+.titleBlock {
+    max-width: fit-content;
+}
+
+.titleBlock h1 {
+    font-size: 1.2rem;
+}
+
+.titleBlock hr {
+    margin-bottom: 2vh;
 }
 
 .addButton {
@@ -80,6 +111,8 @@ main form input{
     padding: 0.5vh 0.9vh 0.5vh 0.9vh;
     border-radius: 5px;
     margin-left: 0.5vw;
+    height: fit-content;
+    margin: auto 0 auto auto;
     cursor: pointer;
     float: right;
 }
@@ -94,6 +127,7 @@ main form input{
     padding: 0.6vw;
     border-radius: 5px;
     cursor: pointer;
+    margin: auto 0.5vw auto 0;
 }
 
 .todo-List {
@@ -105,6 +139,7 @@ main form input{
     border-color: var(--darkblue);
     border-radius: 5px;
     border-width: 4px;
+    padding: 0 1vw;
 }
 
 .todo-List ul li {
@@ -113,4 +148,14 @@ main form input{
     background-color: var(--tan);
     border-radius: 10px;
     color: var(--white);
+    display: flex;
+}
+
+footer, h3 {
+    color: white;
+    font-weight: 400;
+}
+
+footer {
+    padding: 4vw;
 }
