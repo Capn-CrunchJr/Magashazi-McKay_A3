@@ -10,7 +10,6 @@
     </div>
 
     <div class="block2">
-        <h3>help</h3>
     </div>
     <div class="block3">
 
@@ -27,5 +26,5 @@
 </main>
 
 <footer>
-    <h3>Thanks for helping me Dan</h3>
+    <h3>I'll figure this out</h3>
 </footer>

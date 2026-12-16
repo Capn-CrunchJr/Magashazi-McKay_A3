@@ -42,13 +42,14 @@ main {
 nav {
     background-color: var(--darkblue);
     color: var(--white);
-    padding: 4vh 20vw;
+    padding: 4vh;
     display: flex;
     justify-content: space-between;
 }
 
 .block1 {
     max-width: fit-content;
+    margin: auto;
 }
 
 .block1 h1 {
@@ -135,8 +136,9 @@ main form input{
     overflow: auto;
     overflow-x: hidden;
     height: 70vh;
-    scrollbar-color: var(--darkblue) var(--bluishgray);
+    scrollbar-color: var(--bluishgray) var(--skyblue);
     border-color: var(--darkblue);
+    background-color: var(--bluishgray);
     border-radius: 5px;
     border-width: 4px;
     padding: 0 1vw;
