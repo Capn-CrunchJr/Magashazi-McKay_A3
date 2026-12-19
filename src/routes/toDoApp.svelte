@@ -1,9 +1,26 @@
 <script>
+    import {onMount} from 'svelte';
     let toDoItem = $state('');
     let toDoList = $state([]);
+    let storedList;
     
 
-    
+//local storage code
+
+onMount(() => {
+    storedList = localStorage.getItem('storedList');
+    if (storedList) {
+        toDoList = JSON.parse(storedList);
+    }
+})
+
+function updateStorage() {
+    return storedList = localStorage.setItem('storedList', JSON.stringify
+        (toDoList));
+    }
+
+
+
     function addItem(event) {
         //prevent form submission from destroying the page
         event.preventDefault();
@@ -17,14 +34,20 @@
 
         // todoitem value clear
         toDoItem = '';
+        updateStorage();
     }
     //$inspect(toDoList);
 
     function removeItem(index) {
         // remove
         toDoList.splice(index,1);
+        updateStorage();
     }
 
+    function removeDone(){
+        toDoList = toDoList.filter(item => !item.done);
+        updateStorage();
+    }
 
 </script>
 
